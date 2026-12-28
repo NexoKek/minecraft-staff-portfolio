@@ -463,6 +463,20 @@ p {
   border-top: 1px solid var(--line);
 }
 
+.experience-group {
+  margin-top: 38px;
+}
+
+.experience-group-title {
+  margin: 0 0 14px;
+  color: var(--violet);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
 .experience-card {
   min-height: 77px;
   display: grid;
